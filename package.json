@@ -1,1 +1,30 @@
-{"bin":{"diary-mcp":"dist/index.js"},"dependencies":{"@modelcontextprotocol/sdk":"^1.32.2"},"description":"日记 MCP 服务器：让任何支持 MCP 的 AI 客户端（Claude Desktop、Cursor、Cherry Studio 等）都能写日记、看日记、搜日记、改日记；同时提供 REST 接口，供日记网页应用（Crème Journal）调用，MCP 工具和 REST 共用同一份 JSON 数据。","devDependencies":{"@types/node":"^26.6.11","typescript":"^7.0.2"},"keywords":["mcp","model-context-protocol","diary","日记"],"license":"MIT","main":"dist/index.js","name":"diary-mcp","scripts":{"build":"tsc","start":"node dist/index.js","start:http":"MCP_TRANSPORT=http node dist/index.js"},"type":"module","version":"1.0.0"}
+{
+  "bin": {
+    "diary-mcp": "dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "description": "日记 MCP 服务器 v2：官方 MCP SDK + Streamable HTTP，Token 身份验证 + 权限控制；用户日记与 AI 日记严格隔离，AI 写日记时作者身份由服务器根据 Token 自动绑定；同时提供 REST 接口，供日记网页应用（Crème Journal）调用，MCP 工具和 REST 共用同一份 JSON 数据。",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "diary",
+    "日记"
+  ],
+  "license": "MIT",
+  "main": "dist/index.js",
+  "name": "diary-mcp",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "start:http": "MCP_TRANSPORT=http node dist/index.js",
+    "test": "node test/mcp-test.mjs"
+  },
+  "type": "module",
+  "version": "2.0.0"
+}
